@@ -23,7 +23,7 @@
 }
 
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{
   margin:0;
   background:var(--paper);
@@ -33,6 +33,8 @@ body{
   line-height:1.7;
   -webkit-font-smoothing:antialiased;
   text-rendering:optimizeLegibility;
+  overflow-wrap:break-word;
+  word-break:break-word;
 }
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
@@ -65,9 +67,24 @@ li{margin-bottom:.45em}
   transition:.18s;
 }
 .nav-cta:hover{transform:translateY(-1px);box-shadow:var(--shadow)}
+/* 平板與手機：導覽不再消失，改成可橫向滑動的第二行；
+   手機上必須摸得到「一對一課程／文章／MindSpeak」，否則等於只有首頁。 */
 @media(max-width:820px){
-  .nav{display:none}
-  .site-head .wrap{height:60px}
+  .site-head .wrap{
+    height:auto;flex-wrap:wrap;row-gap:8px;
+    padding-top:10px;padding-bottom:10px;
+  }
+  .brand small{display:none}
+  .nav{
+    order:3;width:100%;display:flex;gap:20px;
+    overflow-x:auto;white-space:nowrap;
+    padding-top:8px;border-top:1px solid var(--line-soft);
+    font-size:14px;-webkit-overflow-scrolling:touch;
+    scrollbar-width:none;
+  }
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{padding:2px 0}
+  .nav-cta{padding:8px 14px;font-size:13.5px}
 }
 
 /* ---------- hero ---------- */
@@ -275,10 +292,68 @@ li{margin-bottom:.45em}
 /* ---------- 404 ---------- */
 .center-page{min-height:64vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:60px 0}
 
-/* ---------- reveal ---------- */
-.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
-.reveal.in{opacity:1;transform:none}
+/* ---------- 手機（≤640px）：這一段是給大部分人用的那一版 ---------- */
+@media(max-width:640px){
+  .site-head{position:relative}
+  .wrap{padding:0 18px}
+
+  .hero{padding:40px 0 36px}
+  .eyebrow{font-size:12px;margin-bottom:16px}
+  .hero h1{font-size:clamp(1.95rem,8.4vw,2.6rem);margin-bottom:16px}
+  .hero .lead{font-size:16px;margin-bottom:24px}
+  .wave{margin-top:30px}
+
+  /* 按鈕改成整行，手指好按 */
+  .actions{gap:10px}
+  .btn{width:100%;justify-content:center;padding:13px 18px;font-size:15px}
+
+  .sec{padding:46px 0}
+  .sec.tight{padding:36px 0}
+  .sec-head{margin-bottom:26px}
+  .sec-head .sub{font-size:15.5px}
+
+  .card{padding:20px 18px}
+  .card .num{margin-bottom:10px}
+  .card h3{font-size:17px}
+  .card p{font-size:14.8px}
+
+  .statement{border-radius:18px;padding:24px 20px}
+  .statement p{font-size:1.1rem;line-height:1.6}
+  .statement .small{font-size:15px}
+
+  .step{padding:22px 0}
+  .org-group{padding:16px 0}
+  .org-group p{font-size:15px;line-height:1.85}
+
+  .price{padding:22px 18px}
+  .price .amt{font-size:27px}
+
+  .cta-band{padding:26px 20px;gap:20px}
+  .cta-band .btn{width:100%}
+
+  .article-head{padding:36px 0 22px}
+  .prose{padding:26px 0 18px;max-width:100%}
+  .prose p,.prose li{font-size:16px;line-height:1.8}
+  .prose blockquote{padding:16px 18px;margin:1.3em 0}
+
+  /* 表格在手機不縮字，改成可左右滑動，欄位不會被壓成一字一行 */
+  .prose table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:14.5px}
+  .prose th,.prose td{padding:9px 11px;min-width:7.5em}
+  .prose th,.prose td{width:auto !important}
+
+  .alist li{padding:20px 0}
+  .alist h2{font-size:17.5px}
+  .alist p{font-size:14.8px}
+
+  .card-visual img{max-width:100%}
+  .site-foot{padding:40px 0 32px}
+  .foot-grid{gap:26px}
+  .copy{flex-direction:column;gap:6px;margin-top:24px}
+  .center-page{padding:40px 0;min-height:56vh}
+}
+
 @media(prefers-reduced-motion:reduce){
-  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
   .wave path{animation:none;stroke-dashoffset:0}
+  .btn,.card,.nav a{transition:none}
 }
