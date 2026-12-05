@@ -54,9 +54,9 @@ li{margin-bottom:.45em}
   border-bottom:1px solid var(--line-soft);
 }
 .site-head .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px}
-.brand .mark{width:26px;height:26px;flex:0 0 26px}
-.brand small{display:block;font-weight:400;font-size:11.5px;color:var(--ink-3);letter-spacing:0;line-height:1.2;margin-top:1px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:700;font-size:20px}
+.brand .mark{width:31px;height:31px;flex:0 0 31px}
+.brand small{display:block;font-weight:400;font-size:12px;color:var(--ink-3);letter-spacing:0;line-height:1.2;margin-top:2px}
 .nav{display:flex;gap:26px;font-size:14.5px;font-weight:500;color:var(--ink-2)}
 .nav a{padding:4px 0;border-bottom:2px solid transparent;transition:.18s}
 .nav a:hover{color:var(--ink);border-bottom-color:var(--orange)}
@@ -67,6 +67,15 @@ li{margin-bottom:.45em}
   transition:.18s;
 }
 .nav-cta:hover{transform:translateY(-1px);box-shadow:var(--shadow)}
+
+/* 語言切換：繁／简／EN */
+.lang{display:inline-flex;align-items:center;gap:2px;padding-left:12px;border-left:1px solid var(--line)}
+.lang a{font-size:12.5px;color:var(--ink-3);padding:4px 7px;border-radius:6px;line-height:1;border-bottom:0}
+.lang a:hover{color:var(--ink);background:var(--wash)}
+.lang a.on{color:var(--ink);background:var(--wash);font-weight:500}
+
+/* 简体页：换字体，其余相同 */
+body.hans{font-family:"Poppins","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
 /* 平板與手機：導覽不再消失，改成可橫向滑動的第二行；
    手機上必須摸得到「一對一課程／文章／MindSpeak」，否則等於只有首頁。 */
 @media(max-width:820px){
@@ -296,6 +305,9 @@ li{margin-bottom:.45em}
 @media(max-width:640px){
   .site-head{position:relative}
   .wrap{padding:0 18px}
+  .brand{font-size:17.5px;gap:9px}
+  .brand .mark{width:27px;height:27px;flex:0 0 27px}
+  .lang a{font-size:12px;padding:4px 6px}
 
   .hero{padding:40px 0 36px}
   .eyebrow{font-size:12px;margin-bottom:16px}
