@@ -1,11 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://www.itell.asia/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/"/>
+  </url>
+  <url>
+    <loc>https://www.itell.asia/zh-hans/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/"/>
+  </url>
+  <url>
+    <loc>https://www.itell.asia/en/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/"/>
+  </url>
+  <url>
     <loc>https://www.itell.asia/about/</loc>
     <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/about/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/about/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/about/"/>
   </url>
   <url>
     <loc>https://www.itell.asia/zh-hans/about/</loc>
@@ -13,104 +38,183 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/about/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/about/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/about/"/>
   </url>
   <url>
-    <loc>https://www.itell.asia/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/"/>
-  </url>
-  <url>
-    <loc>https://www.itell.asia/zh-hans/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/"/>
+    <loc>https://www.itell.asia/en/about/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/about/"/>
   </url>
   <url>
     <loc>https://www.itell.asia/fuwu/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/fuwu/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/fuwu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/fuwu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/fuwu/"/>
   </url>
   <url>
     <loc>https://www.itell.asia/zh-hans/fuwu/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/fuwu/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/fuwu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/fuwu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/fuwu/"/>
+  </url>
+  <url>
+    <loc>https://www.itell.asia/en/fuwu/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/fuwu/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/fuwu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/fuwu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/fuwu/"/>
   </url>
   <url>
     <loc>https://www.itell.asia/fuwu/shuohua/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/fuwu/shuohua/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/fuwu/shuohua/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/fuwu/speaking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/fuwu/shuohua/"/>
   </url>
   <url>
     <loc>https://www.itell.asia/zh-hans/fuwu/shuohua/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/fuwu/shuohua/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/fuwu/shuohua/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/fuwu/speaking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/fuwu/shuohua/"/>
+  </url>
+  <url>
+    <loc>https://www.itell.asia/en/fuwu/speaking/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/fuwu/shuohua/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/fuwu/shuohua/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/fuwu/speaking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/fuwu/shuohua/"/>
   </url>
   <url>
     <loc>https://www.itell.asia/fuwu/shengyi/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/fuwu/shengyi/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/fuwu/shengyi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/fuwu/business/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/fuwu/shengyi/"/>
   </url>
   <url>
     <loc>https://www.itell.asia/zh-hans/fuwu/shengyi/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/fuwu/shengyi/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/fuwu/shengyi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/fuwu/business/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/fuwu/shengyi/"/>
+  </url>
+  <url>
+    <loc>https://www.itell.asia/en/fuwu/business/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/fuwu/shengyi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/fuwu/shengyi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/fuwu/business/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/fuwu/shengyi/"/>
   </url>
   <url>
     <loc>https://www.itell.asia/fuwu/ai/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/fuwu/ai/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/fuwu/ai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/fuwu/ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/fuwu/ai/"/>
   </url>
   <url>
     <loc>https://www.itell.asia/zh-hans/fuwu/ai/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/fuwu/ai/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/fuwu/ai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/fuwu/ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/fuwu/ai/"/>
+  </url>
+  <url>
+    <loc>https://www.itell.asia/en/fuwu/ai/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/fuwu/ai/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/fuwu/ai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/fuwu/ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/fuwu/ai/"/>
   </url>
   <url>
     <loc>https://www.itell.asia/opc/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/opc/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/opc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/opc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/opc/"/>
   </url>
   <url>
     <loc>https://www.itell.asia/zh-hans/opc/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/opc/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/opc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/opc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/opc/"/>
+  </url>
+  <url>
+    <loc>https://www.itell.asia/en/opc/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/opc/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/opc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/opc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/opc/"/>
   </url>
   <url>
     <loc>https://www.itell.asia/mindspeak/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/mindspeak/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/mindspeak/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/mindspeak/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/mindspeak/"/>
   </url>
   <url>
     <loc>https://www.itell.asia/zh-hans/mindspeak/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/mindspeak/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/mindspeak/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/mindspeak/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/mindspeak/"/>
+  </url>
+  <url>
+    <loc>https://www.itell.asia/en/mindspeak/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/mindspeak/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/mindspeak/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/mindspeak/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/mindspeak/"/>
   </url>
   <url>
     <loc>https://www.itell.asia/articles/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/articles/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/articles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/articles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/articles/"/>
   </url>
   <url>
     <loc>https://www.itell.asia/zh-hans/articles/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/articles/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/articles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/articles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/articles/"/>
+  </url>
+  <url>
+    <loc>https://www.itell.asia/en/articles/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/articles/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/articles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/articles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/articles/"/>
   </url>
   <url>
     <loc>https://www.itell.asia/articles/huibao-jieshu-yu/</loc>
@@ -123,33 +227,5 @@
     <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/articles/huibao-jieshu-yu/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/articles/huibao-jieshu-yu/"/>
-  </url>
-  <url>
-    <loc>https://www.itell.asia/en/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/"/>
-  </url>
-  <url>
-    <loc>https://www.itell.asia/en/opc/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/opc/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/opc/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/opc/"/>
-  </url>
-  <url>
-    <loc>https://www.itell.asia/en/articles/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/articles/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/articles/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/articles/"/>
-  </url>
-  <url>
-    <loc>https://www.itell.asia/en/about/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/about/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/about/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/about/"/>
   </url>
 </urlset>
