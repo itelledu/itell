@@ -2,15 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.itell.asia/about/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/about/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/about/"/>
   </url>
   <url>
     <loc>https://www.itell.asia/zh-hans/about/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/about/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/about/"/>
   </url>
   <url>
     <loc>https://www.itell.asia/</loc>
@@ -142,5 +144,12 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/articles/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/articles/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/articles/"/>
+  </url>
+  <url>
+    <loc>https://www.itell.asia/en/about/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/about/"/>
   </url>
 </urlset>
