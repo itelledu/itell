@@ -129,4 +129,18 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/"/>
   </url>
+  <url>
+    <loc>https://www.itell.asia/en/opc/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/opc/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/opc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/opc/"/>
+  </url>
+  <url>
+    <loc>https://www.itell.asia/en/articles/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/articles/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/articles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/articles/"/>
+  </url>
 </urlset>
