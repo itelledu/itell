@@ -435,5 +435,6 @@ html,body{overflow-x:clip}
   .band{padding:22px 0}
   .band.wash,.band.warm{padding:30px 0}
   .soft-top:before{height:420px}
-  .nav{gap:10px 13px;font-size:13.3px}
+  .nav{gap:8px 11px;font-size:12.9px;letter-spacing:-.01em}
+  .nav a{padding:2px 0}
 }
