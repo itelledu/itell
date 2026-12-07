@@ -413,8 +413,8 @@ body.hans{font-family:"Poppins","Noto Sans SC","PingFang SC","Microsoft YaHei",s
 .article-head:before{
   content:"";position:absolute;inset:0;z-index:-1;
   background:
-    radial-gradient(720px 320px at 16% -8%,rgba(122,75,246,.09),transparent 62%),
-    radial-gradient(680px 320px at 84% -4%,rgba(255,138,43,.10),transparent 60%);
+    radial-gradient(760px 340px at 16% -6%,rgba(122,75,246,.13),transparent 64%),
+    radial-gradient(720px 340px at 84% -2%,rgba(255,138,43,.14),transparent 62%);
 }
 .band{padding:30px 0}
 .band.wash{background:var(--wash)}
@@ -428,13 +428,13 @@ body.hans{font-family:"Poppins","Noto Sans SC","PingFang SC","Microsoft YaHei",s
 .soft-top:before{
   content:"";position:absolute;left:0;right:0;top:0;height:560px;z-index:-1;pointer-events:none;
   background:
-    radial-gradient(720px 340px at 14% 0%,rgba(122,75,246,.09),transparent 64%),
-    radial-gradient(700px 340px at 86% 0%,rgba(255,138,43,.10),transparent 62%);
+    radial-gradient(760px 380px at 14% 0%,rgba(122,75,246,.13),transparent 66%),
+    radial-gradient(720px 380px at 86% 0%,rgba(255,138,43,.14),transparent 64%);
 }
 @media(max-width:820px){
   .band{padding:22px 0}
   .band.wash,.band.warm{padding:30px 0}
-  .soft-top:before{height:420px}
+  .soft-top:before{height:460px}
   .nav{gap:8px 11px;font-size:12.9px;letter-spacing:-.01em}
   .nav a{padding:2px 0}
 }
