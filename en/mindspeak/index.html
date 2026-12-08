@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -22,7 +22,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@5/700.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-tc@5/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-tc@5/700.css">
-<link rel="stylesheet" href="/assets/style.css?v=20261207f">
+<link rel="stylesheet" href="/assets/style.css?v=20261208a">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -104,10 +104,34 @@
 
 <section class="sec tight" style="padding-top:0">
   <div class="wrap">
-    <figure class="figure" style="margin:0">
-      <img src="/assets/photos/mindspeak-cafe.webp" alt="MindSpeak meet-up: a dozen participants in a café, a handwritten menu board behind them" width="1200" height="749" loading="lazy">
-      <figcaption>MindSpeak in the room: one café, a dozen people, each saying their own part out loud.</figcaption>
-    </figure>
+    <div class="slideshow" data-slideshow role="group" aria-roledescription="Photo carousel" aria-label="MindSpeak in the room" tabindex="0">
+      <div class="stage">
+        <img class="on" src="/assets/photos/mindspeak-01.webp" alt="Ten participants and the coach posing inside the café after a MindSpeak session, handwritten menu board behind them" width="1600" height="1067" fetchpriority="high">
+        <img src="/assets/photos/mindspeak-04.webp" alt="Twelve participants and the coach in front of the Mind Café menu board, one holding a business-model card" width="1600" height="1067" loading="lazy">
+        <img src="/assets/photos/mindspeak-07.webp" alt="Several hands each holding a different card from the 55 Business Models deck, comparing them in a circle" width="1600" height="1067" loading="lazy">
+        <img src="/assets/photos/mindspeak-06.webp" alt="A line-up of participants and the coach outside the Mind Café shopfront" width="1600" height="1067" loading="lazy">
+        <img src="/assets/photos/mindspeak-08.webp" alt="A session in progress: participants seated in a circle while the coach speaks at a whiteboard" width="1600" height="1067" loading="lazy">
+        <img src="/assets/photos/mindspeak-03.webp" alt="Fourteen participants and the coach in a group photo in front of the café's chalkboard" width="1600" height="1067" loading="lazy">
+        <img src="/assets/photos/mindspeak-09.webp" alt="A latte with heart-shaped art in the foreground, the session and speaker blurred behind" width="1600" height="1067" loading="lazy">
+        <img src="/assets/photos/mindspeak-02.webp" alt="Participants posing inside the café, glass window and menu board behind them" width="1600" height="1067" loading="lazy">
+        <img src="/assets/photos/mindspeak-05.webp" alt="Another MindSpeak group outside Mind Café, participants raising a fist" width="1600" height="1067" loading="lazy">
+      </div>
+      <span class="count" aria-hidden="true">1 / 9</span>
+      <button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div class="dots">
+        <button type="button" aria-label="Photo 1" aria-current="true"></button>
+        <button type="button" aria-label="Photo 2"></button>
+        <button type="button" aria-label="Photo 3"></button>
+        <button type="button" aria-label="Photo 4"></button>
+        <button type="button" aria-label="Photo 5"></button>
+        <button type="button" aria-label="Photo 6"></button>
+        <button type="button" aria-label="Photo 7"></button>
+        <button type="button" aria-label="Photo 8"></button>
+        <button type="button" aria-label="Photo 9"></button>
+      </div>
+    </div>
+    <p class="slideshow-cap">Mind Café, Macau. One morning a month; the room is never quite the same.</p>
   </div>
 </section>
 
@@ -156,6 +180,50 @@
     </div>
   </div>
 </section>
+
+
+<script>
+(function(){
+  var boxes=document.querySelectorAll('[data-slideshow]');
+  var calm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  Array.prototype.forEach.call(boxes,function(box){
+    var imgs=[].slice.call(box.querySelectorAll('.stage img'));
+    var dots=[].slice.call(box.querySelectorAll('.dots button'));
+    var num=box.querySelector('.count');
+    var i=0,timer=null,hold=false,DELAY=3000;
+    function show(n){
+      i=(n+imgs.length)%imgs.length;
+      for(var k=0;k<imgs.length;k++){ imgs[k].classList.toggle('on',k===i); }
+      for(var j=0;j<dots.length;j++){
+        if(j===i){dots[j].setAttribute('aria-current','true');}else{dots[j].removeAttribute('aria-current');}
+      }
+      if(num){num.textContent=(i+1)+' / '+imgs.length;}
+    }
+    function stop(){ if(timer){clearInterval(timer);timer=null;} }
+    function play(){ if(calm){return;} stop(); timer=setInterval(function(){ if(!hold&&!document.hidden){show(i+1);} },DELAY); }
+    box.addEventListener('mouseenter',function(){hold=true;});
+    box.addEventListener('mouseleave',function(){hold=false;});
+    box.addEventListener('focusin',function(){hold=true;});
+    box.addEventListener('focusout',function(){hold=false;});
+    box.querySelector('.prev').addEventListener('click',function(){show(i-1);play();});
+    box.querySelector('.next').addEventListener('click',function(){show(i+1);play();});
+    dots.forEach(function(d,k){ d.addEventListener('click',function(){show(k);play();}); });
+    box.addEventListener('keydown',function(e){
+      if(e.key==='ArrowLeft'){e.preventDefault();show(i-1);play();}
+      if(e.key==='ArrowRight'){e.preventDefault();show(i+1);play();}
+    });
+    var x0=null;
+    box.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
+    box.addEventListener('touchend',function(e){
+      if(x0===null){return;}
+      var dx=e.changedTouches[0].clientX-x0;
+      if(Math.abs(dx)>40){ show(dx<0?i+1:i-1); play(); }
+      x0=null;
+    },{passive:true});
+    show(0); play();
+  });
+})();
+</script>
 
 </main>
 
