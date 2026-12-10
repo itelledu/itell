@@ -216,16 +216,4 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.itell.asia/en/articles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itell.asia/articles/"/>
   </url>
-  <url>
-    <loc>https://www.itell.asia/articles/huibao-jieshu-yu/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/articles/huibao-jieshu-yu/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/articles/huibao-jieshu-yu/"/>
-  </url>
-  <url>
-    <loc>https://www.itell.asia/zh-hans/articles/huibao-jieshu-yu/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.itell.asia/articles/huibao-jieshu-yu/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.itell.asia/zh-hans/articles/huibao-jieshu-yu/"/>
-  </url>
 </urlset>
