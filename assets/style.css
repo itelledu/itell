@@ -254,6 +254,9 @@ body.hans{font-family:"Poppins","Noto Sans SC","PingFang SC","Microsoft YaHei",s
 .prose{max-width:720px;padding:22px 0 30px}
 .prose h2{font-size:clamp(1.22rem,2.2vw,1.5rem);margin:2.2em 0 .7em}
 .prose h2:first-child{margin-top:0}
+.prose h3{font-size:1.02rem;font-weight:700;line-height:1.5;margin:1.9em 0 .55em;color:var(--ink)}
+.prose a{color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--orange)}
+.prose a:hover{text-decoration-thickness:2px}
 .prose p{font-size:17px;line-height:1.85;color:#26262f}
 .prose strong{font-weight:700}
 .prose blockquote{
