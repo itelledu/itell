@@ -428,7 +428,7 @@ body.hans{font-family:"Poppins","Noto Sans SC","PingFang SC","Microsoft YaHei",s
 }
 
 /* ---- 資歷頁：時間軸與標題 ---- */
-.about-grid h1{font-size:clamp(1.85rem,3.6vw,2.6rem);margin-bottom:12px}
+.about-grid h1{font-size:clamp(1.85rem,3.6vw,2.6rem);margin-bottom:12px;width:fit-content;background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
 .about-grid .lead{font-size:17px;color:var(--ink-2);line-height:1.75;margin:0 0 14px}
 .tl{list-style:none;padding:0;margin:0;border-left:1px solid var(--line)}
 .tl li{position:relative;padding:0 0 20px 24px}
