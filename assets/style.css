@@ -68,11 +68,11 @@ li{margin-bottom:.45em}
 }
 .nav-cta:hover{transform:translateY(-1px);box-shadow:var(--shadow)}
 
-/* 語言切換：繁／简／EN */
-.lang{display:inline-flex;align-items:center;gap:2px;padding-left:12px;border-left:1px solid var(--line)}
-.lang a{font-size:12.5px;color:var(--ink-3);padding:4px 7px;border-radius:6px;line-height:1;border-bottom:0}
-.lang a:hover{color:var(--ink);background:var(--wash)}
-.lang a.on{color:var(--ink);background:var(--wash);font-weight:500}
+/* 語言切換：繁／简／EN（2026-12-11 改成分段式小藥丸，與導覽區分開） */
+.lang{display:inline-flex;align-items:center;gap:1px;padding:3px;margin-left:8px;border-radius:999px;background:#f2eeff;border:1px solid #e7e0fb}
+.lang a{font-size:12px;color:#6a5c8e;padding:5px 9px;border-radius:999px;line-height:1;border-bottom:0;letter-spacing:.02em}
+.lang a:hover{color:var(--violet);background:rgba(255,255,255,.85)}
+.lang a.on{color:var(--violet);background:#fff;font-weight:500;box-shadow:0 1px 3px rgba(122,75,246,.16)}
 
 /* 简体页：换字体，其余相同 */
 body.hans{font-family:"Poppins","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
@@ -85,7 +85,7 @@ body.hans{font-family:"Poppins","Noto Sans SC","PingFang SC","Microsoft YaHei",s
   }
   .brand{order:1;flex:1 1 auto;min-width:0}
   .brand small{display:none}
-  .lang{order:2;padding-left:0;border-left:0;gap:0}
+  .lang{order:2;padding:3px;margin-left:0;gap:1px}
   .nav-cta{order:3;flex:0 0 auto}
   .nav{
     order:4;width:100%;display:flex;flex-wrap:wrap;gap:14px 18px;
